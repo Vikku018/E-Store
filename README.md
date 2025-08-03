@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+# HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -70,7 +70,7 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 # E-commerce
-=======
+
 # E-Store
 frontend based React
->>>>>>> f0bf0b3a7c5b2648cc9f0a6d65029c69d5081325
+ f0bf0b3a7c5b2648cc9f0a6d65029c69d5081325
