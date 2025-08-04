@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/E-Store/static/css/main.dc4d6ff2.css",
-    "main.js": "/E-Store/static/js/main.a286dbc2.js",
+    "main.js": "/E-Store/static/js/main.292bab01.js",
     "static/js/453.0b71bf06.chunk.js": "/E-Store/static/js/453.0b71bf06.chunk.js",
     "static/media/aboutbg3.png": "/E-Store/static/media/aboutbg3.672034a26ca563bd925e.png",
     "static/media/mattress.jpg": "/E-Store/static/media/mattress.db89d124166a3351306e.jpg",
@@ -61,11 +61,11 @@
     "static/media/wallclock1.webp": "/E-Store/static/media/wallclock1.9c49c2945672154456bc.webp",
     "index.html": "/E-Store/index.html",
     "main.dc4d6ff2.css.map": "/E-Store/static/css/main.dc4d6ff2.css.map",
-    "main.a286dbc2.js.map": "/E-Store/static/js/main.a286dbc2.js.map",
+    "main.292bab01.js.map": "/E-Store/static/js/main.292bab01.js.map",
     "453.0b71bf06.chunk.js.map": "/E-Store/static/js/453.0b71bf06.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dc4d6ff2.css",
-    "static/js/main.a286dbc2.js"
+    "static/js/main.292bab01.js"
   ]
 }
